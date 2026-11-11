@@ -61,6 +61,8 @@ nu trebuie adaugate in Git.
 - Apasa `U` sau butonul **Upgrade-uri** pentru magazin. Jocul continua in timp
   real si cronometrul continua cat timp magazinul este deschis; `U` sau `Esc`
   il inchide.
+- Muzica ambientala ruleaza in fundal; colectarea obiectelor si obtinerea
+  monedelor au efecte sonore separate.
 - Cumpara upgrade-uri de viteza, raza de colectare, castig de monede,
   capacitate de stamina si regenerare cu monedele obtinute.
 - Fiecare tip de gunoi ofera monede in functie de valoarea sa; upgrade-ul de
@@ -75,6 +77,7 @@ nu trebuie adaugate in Git.
 - Copaci, palmieri, tufisuri, pietre, flori si decoratiuni imprastiate pe insula.
 - Zece modele GLB de deseuri, convertite din modelul FBX furnizat, aflate in
   `Assets/Trash`.
+- Muzica si efecte sonore originale WAV in `Assets/Audio`.
 - Meniu principal, magazin de upgrade-uri si ecran de victorie.
 - Clasele de date se construiesc in biblioteci statice; codul meniului,
   motorului, evenimentelor si redarii se afla in fisierele `.cpp` si `.hpp`

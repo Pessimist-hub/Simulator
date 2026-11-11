@@ -8,11 +8,13 @@ void GameEngine::Init() {
     renderer = std::make_unique<Renderer>();
     audio = std::make_unique<AudioController>();
     renderer->Initialize();
+    audio->Initialize();
 }
 
 void GameEngine::Run() {
     while (renderer && !renderer->ShouldClose() && !ui.ShouldExit()) {
         const float deltaTime = GetFrameTime();
+        audio->Update();
         ui.Update(map, player, upgrades, deltaTime);
 
         float dx = 0.0f;
@@ -33,6 +35,7 @@ void GameEngine::Run() {
                     player.coins += reward * player.coinMultiplier;
                     renderer->SpawnCollectionEffect(collectedPosition, reward);
                     audio->PlayPickup();
+                    audio->PlayCoin();
                 }
             }
         }
@@ -42,5 +45,8 @@ void GameEngine::Run() {
 
     if (renderer) {
         renderer->Close();
+    }
+    if (audio) {
+        audio->Close();
     }
 }

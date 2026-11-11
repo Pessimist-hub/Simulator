@@ -49,7 +49,7 @@ TRASH_ASSETS = $(wildcard Assets/Trash/*.glb)
 Renderer.o: Renderer.cpp Renderer.hpp AbstractRenderer.hpp UIManager.hpp UpgradeManager.hpp Map.hpp Player.hpp Point.hpp $(TRASH_ASSETS)
 	$(CXX) $(CPPFLAGS) -c Renderer.cpp -o $@
 
-AudioController.o: AudioController.cpp AudioController.hpp
+AudioController.o: AudioController.cpp AudioController.hpp $(wildcard Assets/Audio/*.wav)
 	$(CXX) $(CPPFLAGS) -c AudioController.cpp -o $@
 
 GameEngine.o: GameEngine.cpp GameEngine.hpp Map.hpp Player.hpp EventListener.hpp Renderer.hpp AudioController.hpp UIManager.hpp UpgradeManager.hpp
