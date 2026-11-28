@@ -1,7 +1,7 @@
 /**
  * @file Player.hpp
  * @brief Player data and stream operations.
- * @project Island Cleaner Simulator
+ * Project: Island Cleaner Simulator
  * @author Pessimist-hub
  * @date 2026
  */

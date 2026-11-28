@@ -1,7 +1,7 @@
 /**
  * @file Item.hpp
  * @brief Trash item data and stream operations.
- * @project Island Cleaner Simulator
+ * Project: Island Cleaner Simulator
  * @author Pessimist-hub
  * @date 2026
  */

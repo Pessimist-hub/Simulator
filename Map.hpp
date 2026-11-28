@@ -1,7 +1,7 @@
 /**
  * @file Map.hpp
  * @brief Island map data, collection operations, and stream support.
- * @project Island Cleaner Simulator
+ * Project: Island Cleaner Simulator
  * @author Pessimist-hub
  * @date 2026
  */

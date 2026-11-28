@@ -1,7 +1,7 @@
 /**
  * @file AbstractRenderer.hpp
  * @brief Abstract interface for rendering the game.
- * @project Island Cleaner Simulator
+ * Project: Island Cleaner Simulator
  * @author Pessimist-hub
  * @date 2026
  */

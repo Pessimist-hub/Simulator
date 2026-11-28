@@ -1,7 +1,7 @@
 /**
  * @file SQLiteMapStorage.hpp
  * @brief Persistent map storage using SQLite.
- * @project Island Cleaner Simulator
+ * Project: Island Cleaner Simulator
  * @author Pessimist-hub
  * @date 2026
  */

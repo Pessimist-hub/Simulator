@@ -1,7 +1,7 @@
 /**
  * @file GameEngine.hpp
  * @brief Game engine composition and lifecycle.
- * @project Island Cleaner Simulator
+ * Project: Island Cleaner Simulator
  * @author Pessimist-hub
  * @date 2026
  */

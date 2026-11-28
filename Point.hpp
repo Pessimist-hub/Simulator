@@ -1,7 +1,7 @@
 /**
  * @file Point.hpp
  * @brief Three-dimensional points and stream operations.
- * @project Island Cleaner Simulator
+ * Project: Island Cleaner Simulator
  * @author Pessimist-hub
  * @date 2026
  */

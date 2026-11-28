@@ -1,7 +1,7 @@
 /**
  * @file Renderer.hpp
  * @brief Concrete renderer declaration.
- * @project Island Cleaner Simulator
+ * Project: Island Cleaner Simulator
  * @author Pessimist-hub
  * @date 2026
  */
