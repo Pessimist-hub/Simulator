@@ -1,14 +1,14 @@
 /**
  * @file EventListener.hpp
- * @brief Input event interface.
- * Project: Island Cleaner Simulator
+ * @brief Interfața pentru evenimentele de intrare.
+ * Proiect: Simulator pentru curățarea insulei
  * @author Pessimist-hub
  * @date 2026
  */
 #pragma once
 
-/** @brief Reads input events for the game engine. */
+/** @brief Citește evenimentele de intrare pentru motorul jocului. */
 struct EventListener {
-    /** @brief Read the most recent input event. @return Input character, or a space when none is available. */
+    /** @brief Citește ultimul eveniment de intrare. @return Caracterul introdus sau un spațiu dacă nu există un eveniment. */
     char GetEvent(); 
 };

@@ -1,7 +1,7 @@
 /**
  * @file SQLiteMapStorage.hpp
- * @brief Persistent map storage using SQLite.
- * Project: Island Cleaner Simulator
+ * @brief Stocarea persistentă a hărții folosind SQLite.
+ * Proiect: Simulator pentru curățarea insulei
  * @author Pessimist-hub
  * @date 2026
  */
@@ -10,21 +10,21 @@
 #include <string>
 #include "Map.hpp"
 
-/** @brief Saves and loads map data using an SQLite database. */
+/** @brief Salvează și încarcă datele hărții într-o bază de date SQLite. */
 class SQLiteMapStorage {
 public:
     /**
-     * @brief Save a map to a database.
-     * @param map Map to save.
-     * @param databasePath Path to the SQLite database file.
+     * @brief Salvează o hartă în baza de date.
+     * @param map Harta de salvat.
+     * @param databasePath Calea către fișierul bazei de date SQLite.
      */
     static void Save(const Map& map, const std::string& databasePath);
 
     /**
-     * @brief Load a map from a database.
-     * @param databasePath Path to the SQLite database file.
-     * @return The loaded map.
-     * @throws std::runtime_error If the database cannot be read.
+     * @brief Încarcă o hartă din baza de date.
+     * @param databasePath Calea către fișierul bazei de date SQLite.
+     * @return Harta încărcată.
+     * @throws std::runtime_error Dacă baza de date nu poate fi citită.
      */
     static Map Load(const std::string& databasePath);
 };

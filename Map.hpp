@@ -1,7 +1,7 @@
 /**
  * @file Map.hpp
- * @brief Island map data, collection operations, and stream support.
- * Project: Island Cleaner Simulator
+ * @brief Datele hărții, operațiile de colectare și suportul pentru fluxuri.
+ * Proiect: Simulator pentru curățarea insulei
  * @author Pessimist-hub
  * @date 2026
  */
@@ -11,57 +11,57 @@
 #include <vector>
 #include "Item.hpp"
 
-/** @brief Stores map dimensions and collectible trash items. */
+/** @brief Stochează dimensiunile hărții și obiectele care pot fi colectate. */
 struct Map {
-    /** @brief Width of the map. */
+    /** @brief Lățimea hărții. */
     float width = 10.0f;
-    /** @brief Depth of the map. */
+    /** @brief Adâncimea hărții. */
     float depth = 10.0f;
-    /** @brief Trash currently present on the map. */
+    /** @brief Obiectele de gunoi aflate pe hartă. */
     std::vector<Item> trash;
 
-    /** @brief Construct a map with default dimensions. */
+    /** @brief Construiește o hartă cu dimensiuni implicite. */
     Map();
 
     /**
-     * @brief Construct a map with explicit dimensions.
-     * @param _width Map width.
-     * @param _depth Map depth.
+     * @brief Construiește o hartă cu dimensiuni explicite.
+     * @param _width Lățimea hărții.
+     * @param _depth Adâncimea hărții.
      */
     Map(float _width, float _depth);
 
-    /** @brief Copy-construct a map. @param other Map to copy. */
+    /** @brief Construiește o copie a hărții. @param other Harta sursă. */
     Map(const Map& other);
 
-    /** @brief Assign another map. @param other Map to copy. @return This map. */
+    /** @brief Atribuie valorile altei hărți. @param other Harta sursă. @return Referință la această hartă. */
     Map& operator=(const Map& other);
 
-    /** @brief Compare map dimensions and contents. @param other Map to compare. @return True when equal. */
+    /** @brief Compară dimensiunile și conținutul hărților. @param other Harta de comparat. @return Adevărat dacă hărțile sunt egale. */
     bool operator==(const Map& other) const;
 
-    /** @brief Compare map dimensions and contents. @param other Map to compare. @return True when different. */
+    /** @brief Compară dimensiunile și conținutul hărților. @param other Harta de comparat. @return Adevărat dacă hărțile diferă. */
     bool operator!=(const Map& other) const;
 
-    /** @brief Populate the map with its initial trash items. */
+    /** @brief Adaugă pe hartă obiectele inițiale de gunoi. */
     void Init();
 
-    /** @brief Count remaining collectible items. @return Number of items with positive value. */
+    /** @brief Numără obiectele care mai pot fi colectate. @return Numărul obiectelor cu valoare pozitivă. */
     int TrashLeft() const;
 
     /**
-     * @brief Remove items within pickup distance of a player.
-     * @param playerPos Player position.
-     * @param range Maximum pickup distance.
-     * @return Number of items removed.
+     * @brief Elimină obiectele aflate în raza de colectare a jucătorului.
+     * @param playerPos Poziția jucătorului.
+     * @param range Distanța maximă de colectare.
+     * @return Numărul obiectelor eliminate.
      */
     int Collect(const Point& playerPos, float range);
 
-    /** @brief Sort trash items by descending coin value. */
+    /** @brief Sortează obiectele descrescător după valoarea în monede. */
     void SortByValue();
 };
 
-/** @brief Read map dimensions and items from a stream. @param in Input stream. @param map Destination map. @return The input stream. */
+/** @brief Citește dimensiunile și obiectele hărții dintr-un flux. @param in Fluxul de intrare. @param map Harta în care se citesc datele. @return Fluxul de intrare. */
 std::istream& operator>>(std::istream& in, Map& map);
 
-/** @brief Write map dimensions and items to a stream. @param out Output stream. @param map Map to write. @return The output stream. */
+/** @brief Scrie dimensiunile și obiectele hărții într-un flux. @param out Fluxul de ieșire. @param map Harta de afișat. @return Fluxul de ieșire. */
 std::ostream& operator<<(std::ostream& out, const Map& map);

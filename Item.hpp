@@ -1,7 +1,7 @@
 /**
  * @file Item.hpp
- * @brief Trash item data and stream operations.
- * Project: Island Cleaner Simulator
+ * @brief Datele unui obiect de gunoi și operațiile cu fluxuri.
+ * Proiect: Simulator pentru curățarea insulei
  * @author Pessimist-hub
  * @date 2026
  */
@@ -10,41 +10,41 @@
 #include <iostream>
 #include "Point.hpp"
 
-/** @brief Represents a collectible item on the island. */
+/** @brief Reprezintă un obiect care poate fi colectat de pe insulă. */
 struct Item {
-    /** @brief Display name of the item. */
+    /** @brief Numele afișat al obiectului. */
     std::string name;
-    /** @brief World position of the item. */
+    /** @brief Poziția obiectului în lumea jocului. */
     Point position;
-    /** @brief Coin value of the item. */
+    /** @brief Valoarea obiectului în monede. */
     int value = 0;
 
-    /** @brief Construct an empty item. */
+    /** @brief Construiește un obiect gol. */
     Item();
 
     /**
-     * @brief Construct an item with its name, position, and value.
-     * @param _name Display name.
-     * @param _position World position.
-     * @param _value Coin value.
+     * @brief Construiește un obiect cu nume, poziție și valoare.
+     * @param _name Numele afișat.
+     * @param _position Poziția în lumea jocului.
+     * @param _value Valoarea în monede.
      */
     Item(const std::string& _name, const Point& _position, int _value);
 
-    /** @brief Copy-construct an item. @param other Item to copy. */
+    /** @brief Construiește o copie a obiectului. @param other Obiectul sursă. */
     Item(const Item& other);
 
-    /** @brief Assign another item. @param other Item to copy. @return This item. */
+    /** @brief Atribuie valorile altui obiect. @param other Obiectul sursă. @return Referință la acest obiect. */
     Item& operator=(const Item& other);
 
-    /** @brief Compare item data. @param other Item to compare. @return True when equal. */
+    /** @brief Compară datele obiectelor. @param other Obiectul de comparat. @return Adevărat dacă obiectele sunt egale. */
     bool operator==(const Item& other) const;
 
-    /** @brief Compare item data. @param other Item to compare. @return True when different. */
+    /** @brief Compară datele obiectelor. @param other Obiectul de comparat. @return Adevărat dacă obiectele diferă. */
     bool operator!=(const Item& other) const;
 };
 
-/** @brief Read an item from a stream. @param in Input stream. @param item Destination item. @return The input stream. */
+/** @brief Citește un obiect dintr-un flux. @param in Fluxul de intrare. @param item Obiectul în care se citesc datele. @return Fluxul de intrare. */
 std::istream& operator>>(std::istream& in, Item& item);
 
-/** @brief Write an item to a stream. @param out Output stream. @param item Item to write. @return The output stream. */
+/** @brief Scrie un obiect într-un flux. @param out Fluxul de ieșire. @param item Obiectul de afișat. @return Fluxul de ieșire. */
 std::ostream& operator<<(std::ostream& out, const Item& item);

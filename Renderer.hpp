@@ -1,21 +1,21 @@
 /**
  * @file Renderer.hpp
- * @brief Concrete renderer declaration.
- * Project: Island Cleaner Simulator
+ * @brief Declarația implementării concrete pentru redare.
+ * Proiect: Simulator pentru curățarea insulei
  * @author Pessimist-hub
  * @date 2026
  */
 #pragma once
 #include "AbstractRenderer.hpp"
 
-/** @brief Provides the simulator's renderer implementation. */
+/** @brief Oferă implementarea sistemului de redare al simulatorului. */
 struct Renderer : public AbstractRenderer {
-    /** @brief Clear the current frame. */
+    /** @brief Curăță cadrul curent. */
     void Clear() override;
 
-    /** @brief Display text. @param text Text to display. */
+    /** @brief Afișează un text. @param text Textul de afișat. */
     void PutText(const std::string& text) override;
 
-    /** @brief Draw the map and player. @param map Map to draw. @param player Player to draw. */
+    /** @brief Desenează harta și jucătorul. @param map Harta de desenat. @param player Jucătorul de desenat. */
     void DrawMap(Map& map, Player& player) override;
 };

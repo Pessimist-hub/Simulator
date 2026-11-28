@@ -1,5 +1,6 @@
-PROJECT_NAME = "Island Cleaner Simulator"
-PROJECT_NUMBER = "Lab 6"
+PROJECT_NAME = "Simulator pentru curățarea insulei"
+PROJECT_NUMBER = "Laboratorul 6"
+OUTPUT_LANGUAGE = Romanian
 OUTPUT_DIRECTORY = docs
 INPUT = .
 FILE_PATTERNS = *.hpp

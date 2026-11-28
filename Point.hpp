@@ -1,7 +1,7 @@
 /**
  * @file Point.hpp
- * @brief Three-dimensional points and stream operations.
- * Project: Island Cleaner Simulator
+ * @brief Puncte tridimensionale și operații cu fluxuri.
+ * Proiect: Simulator pentru curățarea insulei
  * @author Pessimist-hub
  * @date 2026
  */
@@ -9,39 +9,39 @@
 #include <cmath>
 #include <iostream>
 
-/** @brief Represents a position in the simulator's three-dimensional world. */
+/** @brief Reprezintă o poziție în lumea tridimensională a simulatorului. */
 struct Point {
-    /** @brief X coordinate. */
+    /** @brief Coordonata X. */
     float x = 0;
-    /** @brief Y coordinate. */
+    /** @brief Coordonata Y. */
     float y = 0;
-    /** @brief Z coordinate. */
+    /** @brief Coordonata Z. */
     float z = 0;
 
     /**
-     * @brief Construct a point, defaulting omitted coordinates to zero.
-     * @param _x X coordinate.
-     * @param _y Y coordinate.
-     * @param _z Z coordinate.
+     * @brief Construiește un punct; coordonatele omise devin zero.
+     * @param _x Coordonata X.
+     * @param _y Coordonata Y.
+     * @param _z Coordonata Z.
      */
     Point(float _x = 0, float _y = 0, float _z = 0);
 
-    /** @brief Copy-construct a point. @param other Point to copy. */
+    /** @brief Construiește o copie a punctului. @param other Punctul sursă. */
     Point(const Point& other);
 
-    /** @brief Assign another point. @param other Point to copy. @return This point. */
+    /** @brief Atribuie valorile altui punct. @param other Punctul sursă. @return Referință la acest punct. */
     Point& operator=(const Point& other);
 
-    /** @brief Compare coordinates. @param other Point to compare. @return True when equal. */
+    /** @brief Compară coordonatele. @param other Punctul de comparat. @return Adevărat dacă punctele sunt egale. */
     bool operator==(const Point& other) const;
 
-    /** @brief Compare coordinates. @param other Point to compare. @return True when different. */
+    /** @brief Compară coordonatele. @param other Punctul de comparat. @return Adevărat dacă punctele diferă. */
     bool operator!=(const Point& other) const;
 
     /**
-     * @brief Calculate Euclidean distance to another point.
-     * @param other Destination point.
-     * @return Distance between the two points.
+     * @brief Calculează distanța euclidiană până la alt punct.
+     * @param other Punctul de destinație.
+     * @return Distanța dintre cele două puncte.
      */
     float DistanceTo(const Point& other) const {
         float dx = x - other.x;
@@ -51,8 +51,8 @@ struct Point {
     }
 };
 
-/** @brief Read three coordinates from a stream. @param in Input stream. @param point Destination point. @return The input stream. */
+/** @brief Citește trei coordonate dintr-un flux. @param in Fluxul de intrare. @param point Punctul în care se citesc coordonatele. @return Fluxul de intrare. */
 std::istream& operator>>(std::istream& in, Point& point);
 
-/** @brief Write three coordinates to a stream. @param out Output stream. @param point Point to write. @return The output stream. */
+/** @brief Scrie trei coordonate într-un flux. @param out Fluxul de ieșire. @param point Punctul de afișat. @return Fluxul de ieșire. */
 std::ostream& operator<<(std::ostream& out, const Point& point);

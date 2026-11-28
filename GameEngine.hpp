@@ -1,7 +1,7 @@
 /**
  * @file GameEngine.hpp
- * @brief Game engine composition and lifecycle.
- * Project: Island Cleaner Simulator
+ * @brief Componentele și ciclul de funcționare al motorului jocului.
+ * Proiect: Simulator pentru curățarea insulei
  * @author Pessimist-hub
  * @date 2026
  */
@@ -13,22 +13,22 @@
 #include "Renderer.hpp"
 #include "AudioController.hpp"
 
-/** @brief Coordinates the map, player, input, rendering, and audio systems. */
+/** @brief Coordonează harta, jucătorul, intrarea, redarea și sunetul. */
 struct GameEngine {
-    /** @brief Current island map. */
+    /** @brief Harta curentă a insulei. */
     Map map;
-    /** @brief Current player state. */
+    /** @brief Starea curentă a jucătorului. */
     Player player;
-    /** @brief Input event source. */
+    /** @brief Sursa evenimentelor de intrare. */
     std::unique_ptr<EventListener> listener;
-    /** @brief Renderer implementation. */
+    /** @brief Implementarea sistemului de redare. */
     std::unique_ptr<AbstractRenderer> renderer;
-    /** @brief Audio controller. */
+    /** @brief Controlerul audio. */
     std::unique_ptr<AudioController> audio;
 
-    /** @brief Initialize the map and game subsystems. */
+    /** @brief Inițializează harta și subsistemele jocului. */
     void Init();
 
-    /** @brief Run one update and rendering cycle. */
+    /** @brief Rulează un ciclu de actualizare și redare. */
     void Run();
 };

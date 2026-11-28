@@ -1,7 +1,7 @@
 /**
  * @file AbstractRenderer.hpp
- * @brief Abstract interface for rendering the game.
- * Project: Island Cleaner Simulator
+ * @brief Interfața abstractă pentru redarea jocului.
+ * Proiect: Simulator pentru curățarea insulei
  * @author Pessimist-hub
  * @date 2026
  */
@@ -10,21 +10,21 @@
 #include "Map.hpp"
 #include "Player.hpp"
 
-/** @brief Defines drawing operations required by the game engine. */
+/** @brief Definește operațiile de redare necesare motorului jocului. */
 struct AbstractRenderer {
-    /** @brief Clear the current frame. */
+    /** @brief Curăță cadrul curent. */
     virtual void Clear() = 0;
 
-    /** @brief Display text. @param text Text to display. */
+    /** @brief Afișează un text. @param text Textul de afișat. */
     virtual void PutText(const std::string& text) = 0;
 
     /**
-     * @brief Draw the current map and player.
-     * @param map Map to draw.
-     * @param player Player to draw.
+     * @brief Desenează harta curentă și jucătorul.
+     * @param map Harta de desenat.
+     * @param player Jucătorul de desenat.
      */
     virtual void DrawMap(Map& map, Player& player) = 0;
 
-    /** @brief Destroy the renderer through its abstract interface. */
+    /** @brief Distruge redarea prin intermediul interfeței abstracte. */
     virtual ~AbstractRenderer() = default;
 };

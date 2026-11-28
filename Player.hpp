@@ -1,7 +1,7 @@
 /**
  * @file Player.hpp
- * @brief Player data and stream operations.
- * Project: Island Cleaner Simulator
+ * @brief Datele jucătorului și operațiile cu fluxuri.
+ * Proiect: Simulator pentru curățarea insulei
  * @author Pessimist-hub
  * @date 2026
  */
@@ -9,59 +9,59 @@
 #include <iostream>
 #include "Point.hpp"
 
-/** @brief Stores the player's position, coins, and upgrade values. */
+/** @brief Stochează poziția jucătorului, monedele și valorile îmbunătățirilor. */
 struct Player {
-    /** @brief Current world position. */
+    /** @brief Poziția curentă în lumea jocului. */
     Point position;
-    /** @brief Coins currently owned. */
+    /** @brief Numărul de monede deținute. */
     int coins = 0;
-    /** @brief Current movement speed. */
+    /** @brief Viteza curentă de deplasare. */
     float movementSpeed = 1.0f;
-    /** @brief Current trash pickup distance. */
+    /** @brief Distanța curentă de colectare a obiectelor. */
     float pickupRange = 1.5f;
 
-    /** @brief Construct a player with default values. */
+    /** @brief Construiește un jucător cu valori implicite. */
     Player();
 
     /**
-     * @brief Construct a player with explicit values.
-     * @param _position Initial world position.
-     * @param _coins Initial coin count.
-     * @param _speed Initial movement speed.
-     * @param _range Initial pickup distance.
+     * @brief Construiește un jucător cu valori explicite.
+     * @param _position Poziția inițială.
+     * @param _coins Numărul inițial de monede.
+     * @param _speed Viteza inițială de deplasare.
+     * @param _range Distanța inițială de colectare.
      */
     Player(const Point& _position, int _coins, float _speed, float _range);
 
-    /** @brief Copy-construct a player. @param other Player to copy. */
+    /** @brief Construiește o copie a jucătorului. @param other Jucătorul sursă. */
     Player(const Player& other);
 
-    /** @brief Assign another player. @param other Player to copy. @return This player. */
+    /** @brief Atribuie valorile altui jucător. @param other Jucătorul sursă. @return Referință la acest jucător. */
     Player& operator=(const Player& other);
 
-    /** @brief Compare player data. @param other Player to compare. @return True when equal. */
+    /** @brief Compară datele jucătorilor. @param other Jucătorul de comparat. @return Adevărat dacă jucătorii sunt egali. */
     bool operator==(const Player& other) const;
 
-    /** @brief Compare player data. @param other Player to compare. @return True when different. */
+    /** @brief Compară datele jucătorilor. @param other Jucătorul de comparat. @return Adevărat dacă jucătorii diferă. */
     bool operator!=(const Player& other) const;
 
     /**
-     * @brief Move the player within the map.
-     * @param dx Horizontal movement.
-     * @param dz Depth movement.
-     * @param mapWidth Map width.
-     * @param mapDepth Map depth.
+     * @brief Deplasează jucătorul în limitele hărții.
+     * @param dx Deplasarea pe axa orizontală.
+     * @param dz Deplasarea pe axa adâncimii.
+     * @param mapWidth Lățimea hărții.
+     * @param mapDepth Adâncimea hărții.
      */
     void Move(float dx, float dz, float mapWidth, float mapDepth);
 
-    /** @brief Purchase a movement speed upgrade. */
+    /** @brief Cumpără o îmbunătățire a vitezei de deplasare. */
     void BuySpeed();
 
-    /** @brief Purchase a pickup range upgrade. */
+    /** @brief Cumpără o îmbunătățire a distanței de colectare. */
     void BuyRange();
 };
 
-/** @brief Read player data from a stream. @param in Input stream. @param player Destination player. @return The input stream. */
+/** @brief Citește datele jucătorului dintr-un flux. @param in Fluxul de intrare. @param player Jucătorul în care se citesc datele. @return Fluxul de intrare. */
 std::istream& operator>>(std::istream& in, Player& player);
 
-/** @brief Write player data to a stream. @param out Output stream. @param player Player to write. @return The output stream. */
+/** @brief Scrie datele jucătorului într-un flux. @param out Fluxul de ieșire. @param player Jucătorul de afișat. @return Fluxul de ieșire. */
 std::ostream& operator<<(std::ostream& out, const Player& player);

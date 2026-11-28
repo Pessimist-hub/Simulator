@@ -1,9 +1,9 @@
-# Island Cleaner Simulator
+# Simulator pentru curățarea insulei
 
-Proiect C++ realizat pentru laboratoarele de programare. Modelul descrie un
-jucător care curăță o insulă de obiecte de gunoi. Ramurile `lab03`–`lab06`
-extind proiectul cu constructori și operatori, STL, biblioteci statice,
-stocare SQLite, documentație și teste.
+Proiect C++ realizat pentru laboratoarele de programare. Jucătorul are ca scop
+curățarea unei insule de obiecte de gunoi. Ramurile `lab03`–`lab06` extind
+proiectul cu constructori și operatori, STL, biblioteci statice, stocare
+SQLite, documentație și teste.
 
 ## Regulile jocului
 
@@ -59,8 +59,9 @@ operațiile de bază ale hărții și salvarea/încărcarea prin SQLite.
 
 ## Documentație API
 
-Fișierele header conțin comentarii Doxygen cu metadate, descrieri de clase și
-descrieri ale metodelor. Pentru generarea paginilor HTML:
+Fișierele header conțin comentarii Doxygen în limba română, cu metadate,
+descrieri de clase și descrieri ale metodelor. Interfața generată este tot în
+limba română. Pentru generarea paginilor HTML:
 
 ```sh
 doxygen Doxyfile
