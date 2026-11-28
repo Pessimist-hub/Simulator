@@ -1,34 +1,48 @@
-all: IslandCleaner
+CXX = g++
+CPPFLAGS = -std=c++17 -Wall
 
-IslandCleaner: Point.o Item.o Player.o Map.o EventListener.o Renderer.o AudioController.o GameEngine.o main.o
-	g++ -o IslandCleaner.exe Point.o Item.o Player.o Map.o EventListener.o Renderer.o AudioController.o GameEngine.o main.o
+OBJECTS = Point.o Item.o Player.o Map.o EventListener.o Renderer.o \
+	AudioController.o GameEngine.o Main.o
 
-Point.o:
-	g++ -std=c++17 Point.cpp -o Point.o -c
+ifeq ($(OS),Windows_NT)
+REMOVE_BUILD_FILES = powershell -NoProfile -Command "Remove-Item -Force -ErrorAction SilentlyContinue *.o,*.exe"
+else
+REMOVE_BUILD_FILES = rm -f *.o *.exe
+endif
 
-Item.o:
-	g++ -std=c++17 Item.cpp -o Item.o -c
+all: IslandCleaner.exe
 
-Player.o:
-	g++ -std=c++17 Player.cpp -o Player.o -c
+IslandCleaner.exe: $(OBJECTS)
+	$(CXX) $(CPPFLAGS) -o $@ $(OBJECTS)
 
-Map.o:
-	g++ -std=c++17 Map.cpp -o Map.o -c
+Point.o: Point.cpp Point.hpp
+	$(CXX) $(CPPFLAGS) -c Point.cpp -o $@
 
-EventListener.o:
-	g++ -std=c++17 EventListener.cpp -o EventListener.o -c
+Item.o: Item.cpp Item.hpp Point.hpp
+	$(CXX) $(CPPFLAGS) -c Item.cpp -o $@
 
-Renderer.o:
-	g++ -std=c++17 Renderer.cpp -o Renderer.o -c
+Player.o: Player.cpp Player.hpp Point.hpp
+	$(CXX) $(CPPFLAGS) -c Player.cpp -o $@
 
-AudioController.o:
-	g++ -std=c++17 AudioController.cpp -o AudioController.o -c
+Map.o: Map.cpp Map.hpp Item.hpp Point.hpp
+	$(CXX) $(CPPFLAGS) -c Map.cpp -o $@
 
-GameEngine.o:
-	g++ -std=c++17 GameEngine.cpp -o GameEngine.o -c
+EventListener.o: EventListener.cpp EventListener.hpp
+	$(CXX) $(CPPFLAGS) -c EventListener.cpp -o $@
 
-main.o:
-	g++ -std=c++17 main.cpp -o main.o -c
+Renderer.o: Renderer.cpp Renderer.hpp Map.hpp Player.hpp
+	$(CXX) $(CPPFLAGS) -c Renderer.cpp -o $@
+
+AudioController.o: AudioController.cpp AudioController.hpp
+	$(CXX) $(CPPFLAGS) -c AudioController.cpp -o $@
+
+GameEngine.o: GameEngine.cpp GameEngine.hpp Map.hpp Player.hpp EventListener.hpp Renderer.hpp AudioController.hpp
+	$(CXX) $(CPPFLAGS) -c GameEngine.cpp -o $@
+
+Main.o: Main.cpp GameEngine.hpp Point.hpp Item.hpp Player.hpp Map.hpp
+	$(CXX) $(CPPFLAGS) -c Main.cpp -o $@
 
 clean:
-	rm -f *.o *.exe
+	$(REMOVE_BUILD_FILES)
+
+.PHONY: all clean
