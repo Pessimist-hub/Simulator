@@ -31,6 +31,10 @@ int main() {
     std::transform(map.trash.begin(), map.trash.end(), std::back_inserter(names),
         [](const Item& item) { return item.name; });
     std::sort(names.begin(), names.end());
+    std::vector<std::string> copiedNames;
+    std::copy(names.begin(), names.end(), std::back_inserter(copiedNames));
+    std::cout << "Copied names match: "
+        << std::equal(names.begin(), names.end(), copiedNames.begin(), copiedNames.end()) << "\n";
     std::cout << "Item names sorted:\n";
     std::copy(names.begin(), names.end(), std::ostream_iterator<std::string>(std::cout, "\n"));
 
