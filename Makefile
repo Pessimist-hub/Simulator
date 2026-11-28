@@ -3,14 +3,15 @@ AR = ar
 CPPFLAGS = -std=c++17 -Wall
 LDLIBS = -lsqlite3
 ifeq ($(OS),Windows_NT)
-REMOVE_BUILD_FILES = powershell -NoProfile -Command "Remove-Item -Force -ErrorAction SilentlyContinue *.o,*.a,*.exe"
+REMOVE_BUILD_FILES = powershell -NoProfile -Command 'Get-ChildItem -File | Where-Object { $$_.Extension -in @(".o", ".a", ".exe") } | Remove-Item -Force -ErrorAction Stop; if (Test-Path "tests") { Get-ChildItem -LiteralPath "tests" -File | Where-Object { $$_.Extension -in @(".o", ".exe") } | Remove-Item -Force -ErrorAction Stop; if (Test-Path "tests/test_map_storage.db") { Remove-Item -LiteralPath "tests/test_map_storage.db" -Force -ErrorAction Stop } }'
 else
-REMOVE_BUILD_FILES = rm -f *.o *.a *.exe
+REMOVE_BUILD_FILES = rm -f *.o *.a *.exe tests/*.o tests/*.exe tests/test_map_storage.db
 endif
 
 DATA_LIBS = libmap.a libplayer.a libitem.a libpoint.a
 OBJECTS = EventListener.o Renderer.o AudioController.o GameEngine.o \
 	SQLiteMapStorage.o Main.o
+TEST_TARGET = tests/SimulatorTests.exe
 
 all: IslandCleaner.exe
 
@@ -59,7 +60,13 @@ SQLiteMapStorage.o: SQLiteMapStorage.cpp SQLiteMapStorage.hpp Map.hpp Item.hpp P
 Main.o: Main.cpp Point.hpp Item.hpp Player.hpp Map.hpp GameEngine.hpp SQLiteMapStorage.hpp
 	$(CXX) $(CPPFLAGS) -c Main.cpp -o $@
 
+$(TEST_TARGET): tests/SimulatorTests.cpp SQLiteMapStorage.o $(DATA_LIBS)
+	$(CXX) $(CPPFLAGS) -I. -o $@ tests/SimulatorTests.cpp SQLiteMapStorage.o $(DATA_LIBS) $(LDLIBS)
+
+test: $(TEST_TARGET)
+	./$(TEST_TARGET)
+
 clean:
 	$(REMOVE_BUILD_FILES)
 
-.PHONY: all clean
+.PHONY: all clean test

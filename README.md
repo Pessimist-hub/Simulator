@@ -1,60 +1,39 @@
 # Island Cleaner Simulator
 
-Un proiect C++ despre un jucător care curăță o insulă de deșeuri. Acest
-repository este dezvoltat în cadrul laboratoarelor de programare C++.
+Proiect C++ realizat pentru laboratoarele de programare. Modelul descrie un
+jucător care curăță o insulă de obiecte de gunoi. Ramurile `lab03`–`lab06`
+extind proiectul cu constructori și operatori, STL, biblioteci statice,
+stocare SQLite, documentație și teste.
 
-> **Starea proiectului:** codul conține modelele de bază ale jocului și o
-> demonstrație a operațiilor C++. Mecanici precum mișcarea jucătorului,
-> cumpărarea upgrade-urilor și redarea hărții sunt încă în lucru.
+## Regulile jocului
 
-## Despre joc
+1. Scopul jucătorului este să curețe insula de toate obiectele de gunoi.
+2. Deșeurile au o poziție și o valoare în monede.
+3. Jucătorul se deplasează pe insulă și colectează obiectele aflate în raza sa.
+4. Monedele pot fi folosite pentru îmbunătățiri de viteză și rază de colectare.
+5. Insula este curățată când nu mai rămân obiecte.
 
-Jucătorul explorează insula și adună deșeurile pentru a o curăța. Ideile
-prevăzute pentru joc includ:
+Acestea sunt regulile prevăzute pentru joc. Versiunea curentă este un prototip
+de consolă pentru laboratoare; mișcarea și redarea interactivă nu sunt încă
+implementate complet.
 
-- deplasarea pe hartă cu tastele `W`, `A`, `S`, `D`;
-- colectarea deșeurilor și obținerea de monede;
-- upgrade-uri pentru viteză și distanța de colectare;
-- afișarea numărului de obiecte rămase;
-- încheierea jocului după curățarea insulei.
+## Dependențe
 
-## Structura proiectului
+- Windows cu MSYS2 UCRT64 (sau un mediu compatibil cu GNU Make);
+- `g++` cu suport C++17;
+- GNU Make și GNU `ar`;
+- SQLite 3, inclusiv header-ul `sqlite3.h` și biblioteca de dezvoltare;
+- Doxygen pentru generarea opțională a documentației HTML.
 
-| Componentă | Responsabilitate |
-|---|---|
-| `Point` | Coordonate 3D și calculul distanței |
-| `Item` | Numele, poziția și valoarea unui obiect |
-| `Player` | Poziția, monedele și parametrii jucătorului |
-| `Map` | Dimensiunile hărții și obiectele de pe insulă |
-| `GameEngine` | Inițializarea și rularea jocului |
-| `Renderer` | Interfața de afișare a hărții și a textului |
-| `EventListener` | Preluarea evenimentelor de intrare |
-| `AudioController` | Gestionarea sunetelor |
-
-## Laboratorul 5 — Module, biblioteci și SQLite
-
-Clasele de date sunt construite în biblioteci statice separate: `libpoint.a`,
-`libitem.a`, `libplayer.a` și `libmap.a`. Aplicația folosește biblioteca
-externă SQLite pentru a salva și încărca dimensiunile hărții și obiectele de
-pe insulă în `island_cleaner.db`. La pornire, demonstrația salvează harta în
-SQLite și o citește înapoi.
-
-### Dependențe
-
-- `g++` compatibil cu C++17
-- GNU Make
-- SQLite 3 (header-ele și biblioteca de dezvoltare, inclusiv `sqlite3.h` /
-  `-lsqlite3`)
-
-În MSYS2 UCRT64, SQLite poate fi instalat cu:
+În MSYS2 UCRT64, SQLite și Doxygen se pot instala astfel:
 
 ```sh
-pacman -S mingw-w64-ucrt-x86_64-sqlite3
+pacman -S mingw-w64-ucrt-x86_64-sqlite3 mingw-w64-ucrt-x86_64-doxygen
 ```
 
-### Construire și rulare
+## Construire și rulare
 
-Din terminalul MSYS2 UCRT64, în directorul proiectului:
+Din directorul proiectului, în MSYS2 UCRT64:
 
 ```sh
 make clean
@@ -62,34 +41,41 @@ make
 ./IslandCleaner.exe
 ```
 
-Bibliotecile și fișierele obiect sunt generate la build și nu trebuie adăugate
-în Git. Baza de date creată de program rămâne locală și este ignorată de Git.
+Makefile-ul creează biblioteci statice pentru `Point`, `Item`, `Player` și
+`Map`, apoi le leagă în aplicație împreună cu SQLite. Fișierele obiect,
+arhivele și executabilele sunt generate local de Makefile.
 
-## Laboratorul 4 — Biblioteca standard C++ și STL
+## Teste
 
-Codul folosește elemente din biblioteca standard C++ pentru gestionarea
-datelor și resurselor:
+Testele pentru modelele de date și stocarea hărții folosesc aserțiuni din
+biblioteca standard C++; nu este necesar un framework extern:
 
-- `std::vector` pentru colecția de obiecte;
-- `std::string` pentru text;
-- fluxuri de intrare și ieșire (`std::istream`, `std::ostream`);
-- referințe și `std::unique_ptr` pentru lucrul cu obiecte;
-- algoritmi STL pentru sortare, căutare, copiere și filtrare.
+```sh
+make test
+```
 
-Programul demonstrează aceste operații prin afișarea obiectelor, sortarea
-numelor și căutarea unui obiect.
+Testele acoperă constructorii, atribuirea, comparațiile, fluxurile,
+operațiile de bază ale hărții și salvarea/încărcarea prin SQLite.
 
-## Laboratorul 3 — Constructori și operatori
+## Documentație API
 
-Pentru structurile jocului au fost implementați constructori și operatori de
-comparare, atribuire și flux:
+Fișierele header conțin comentarii Doxygen cu metadate, descrieri de clase și
+descrieri ale metodelor. Pentru generarea paginilor HTML:
 
-| Tip | Constructori | Operatori |
-|---|---|---|
-| `Point` | implicit, cu parametri, de copiere | `=`, `==`, `!=`, `>>`, `<<` |
-| `Item` | implicit, cu parametri, de copiere | `=`, `==`, `!=`, `>>`, `<<` |
-| `Player` | implicit, cu parametri, de copiere | `=`, `==`, `!=`, `>>`, `<<` |
-| `Map` | implicit, cu parametri, de copiere | `=`, `==`, `!=`, `>>`, `<<` |
+```sh
+doxygen Doxyfile
+```
 
-`AbstractRenderer` definește interfața abstractă pentru redare, iar
-`Renderer` o implementează.
+## Structura principală
+
+| Componentă | Responsabilitate |
+|---|---|
+| `Point` | Coordonate 3D și calculul distanței |
+| `Item` | Numele, poziția și valoarea unui obiect |
+| `Player` | Poziția, monedele și parametrii jucătorului |
+| `Map` | Dimensiunile hărții și obiectele de pe insulă |
+| `SQLiteMapStorage` | Salvarea și încărcarea hărții |
+| `GameEngine` | Inițializarea și rularea jocului |
+| `AbstractRenderer` / `Renderer` | Interfața și implementarea redării |
+| `EventListener` | Preluarea evenimentelor de intrare |
+| `AudioController` | Gestionarea sunetelor |
