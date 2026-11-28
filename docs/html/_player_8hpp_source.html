@@ -1,0 +1,158 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ro">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Simulator pentru curățarea insulei:  Fişierul sursă Player.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Simulator pentru curățarea insulei<span id="projectnumber">&#160;Laboratorul 6</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generat de Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Caută',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_player_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Se încarcă...</div>
+<div class="SRStatus" id="Searching">Căutare...</div>
+<div class="SRStatus" id="NoMatches">Niciun rezultat</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Player.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_player_8hpp.html">Vezi documentaţia.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="_point_8hpp.html">Point.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span></div>
+<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="struct_player.html">   13</a></span><span class="keyword">struct </span><a class="code hl_function" href="struct_player.html#affe0cc3cb714f6deb4e62f0c0d3f1fd8">Player</a> {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="struct_player.html#a1b6f84833e7861d88242738b466e8136">   15</a></span>    <a class="code hl_struct" href="struct_point.html">Point</a> <a class="code hl_variable" href="struct_player.html#a1b6f84833e7861d88242738b466e8136">position</a>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="struct_player.html#adeeb2f4856cdf6a0facef94a892c751c">   17</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_player.html#adeeb2f4856cdf6a0facef94a892c751c">coins</a> = 0;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="struct_player.html#aac9c0114d8784c5230fe910e0dc24f4b">   19</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_player.html#aac9c0114d8784c5230fe910e0dc24f4b">movementSpeed</a> = 1.0f;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="struct_player.html#a893fad2b12470063322ea7962db429bf">   21</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_player.html#a893fad2b12470063322ea7962db429bf">pickupRange</a> = 1.5f;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="struct_player.html#affe0cc3cb714f6deb4e62f0c0d3f1fd8">   24</a></span>    <a class="code hl_function" href="struct_player.html#affe0cc3cb714f6deb4e62f0c0d3f1fd8">Player</a>();</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="struct_player.html#a6ad76399886e61c407f8afc713145f9d">   33</a></span>    <a class="code hl_function" href="struct_player.html#a6ad76399886e61c407f8afc713145f9d">Player</a>(<span class="keyword">const</span> <a class="code hl_struct" href="struct_point.html">Point</a>&amp; _position, <span class="keywordtype">int</span> _coins, <span class="keywordtype">float</span> _speed, <span class="keywordtype">float</span> _range);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="struct_player.html#a4a8b7f689e924b15a9e6f9888983fb43">   36</a></span>    <a class="code hl_function" href="struct_player.html#a4a8b7f689e924b15a9e6f9888983fb43">Player</a>(<span class="keyword">const</span> <a class="code hl_function" href="struct_player.html#affe0cc3cb714f6deb4e62f0c0d3f1fd8">Player</a>&amp; other);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="struct_player.html#a36425d47a907d6fbf6d5b7b58bec5e77">   39</a></span>    <a class="code hl_function" href="struct_player.html#affe0cc3cb714f6deb4e62f0c0d3f1fd8">Player</a>&amp; <a class="code hl_function" href="struct_player.html#a36425d47a907d6fbf6d5b7b58bec5e77">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="struct_player.html#affe0cc3cb714f6deb4e62f0c0d3f1fd8">Player</a>&amp; other);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="struct_player.html#a9cb83df3e8030640711108c5c4ffab4f">   42</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="struct_player.html#a9cb83df3e8030640711108c5c4ffab4f">operator==</a>(<span class="keyword">const</span> <a class="code hl_function" href="struct_player.html#affe0cc3cb714f6deb4e62f0c0d3f1fd8">Player</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="struct_player.html#a56ac1b030897173395f18c99f522827b">   45</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="struct_player.html#a56ac1b030897173395f18c99f522827b">operator!=</a>(<span class="keyword">const</span> <a class="code hl_function" href="struct_player.html#affe0cc3cb714f6deb4e62f0c0d3f1fd8">Player</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="struct_player.html#a7a097f8bbd71465ecb1d2af9437b5a12">   54</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="struct_player.html#a7a097f8bbd71465ecb1d2af9437b5a12">Move</a>(<span class="keywordtype">float</span> dx, <span class="keywordtype">float</span> dz, <span class="keywordtype">float</span> mapWidth, <span class="keywordtype">float</span> mapDepth);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="struct_player.html#a87754282452d80003ec09db495b0bce6">   57</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="struct_player.html#a87754282452d80003ec09db495b0bce6">BuySpeed</a>();</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="struct_player.html#a5e26b919b7d0174af623068c9ad48500">   60</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="struct_player.html#a5e26b919b7d0174af623068c9ad48500">BuyRange</a>();</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>};</div>
+</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="_player_8hpp.html#ad2dc7559b1d1edad74bda1324df683d2">   64</a></span>std::istream&amp; <a class="code hl_function" href="_player_8hpp.html#ad2dc7559b1d1edad74bda1324df683d2">operator&gt;&gt;</a>(std::istream&amp; in, <a class="code hl_struct" href="struct_player.html">Player</a>&amp; player);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="_player_8hpp.html#accdabb2365320e1d5898391d92cd43c9">   67</a></span>std::ostream&amp; <a class="code hl_function" href="_player_8hpp.html#accdabb2365320e1d5898391d92cd43c9">operator&lt;&lt;</a>(std::ostream&amp; out, <span class="keyword">const</span> <a class="code hl_struct" href="struct_player.html">Player</a>&amp; player);</div>
+<div class="ttc" id="a_player_8hpp_html_accdabb2365320e1d5898391d92cd43c9"><div class="ttname"><a href="_player_8hpp.html#accdabb2365320e1d5898391d92cd43c9">operator&lt;&lt;</a></div><div class="ttdeci">std::ostream &amp; operator&lt;&lt;(std::ostream &amp;out, const Player &amp;player)</div><div class="ttdoc">Scrie datele jucătorului într-un flux.</div></div>
+<div class="ttc" id="a_player_8hpp_html_ad2dc7559b1d1edad74bda1324df683d2"><div class="ttname"><a href="_player_8hpp.html#ad2dc7559b1d1edad74bda1324df683d2">operator&gt;&gt;</a></div><div class="ttdeci">std::istream &amp; operator&gt;&gt;(std::istream &amp;in, Player &amp;player)</div><div class="ttdoc">Citește datele jucătorului dintr-un flux.</div></div>
+<div class="ttc" id="a_point_8hpp_html"><div class="ttname"><a href="_point_8hpp.html">Point.hpp</a></div><div class="ttdoc">Puncte tridimensionale și operații cu fluxuri. Proiect: Simulator pentru curățarea insulei.</div></div>
+<div class="ttc" id="astruct_player_html"><div class="ttname"><a href="struct_player.html">Player</a></div><div class="ttdoc">Stochează poziția jucătorului, monedele și valorile îmbunătățirilor.</div><div class="ttdef"><b>Definition</b> Player.hpp:13</div></div>
+<div class="ttc" id="astruct_player_html_a1b6f84833e7861d88242738b466e8136"><div class="ttname"><a href="struct_player.html#a1b6f84833e7861d88242738b466e8136">Player::position</a></div><div class="ttdeci">Point position</div><div class="ttdoc">Poziția curentă în lumea jocului.</div><div class="ttdef"><b>Definition</b> Player.hpp:15</div></div>
+<div class="ttc" id="astruct_player_html_a36425d47a907d6fbf6d5b7b58bec5e77"><div class="ttname"><a href="struct_player.html#a36425d47a907d6fbf6d5b7b58bec5e77">Player::operator=</a></div><div class="ttdeci">Player &amp; operator=(const Player &amp;other)</div><div class="ttdoc">Atribuie valorile altui jucător.</div></div>
+<div class="ttc" id="astruct_player_html_a4a8b7f689e924b15a9e6f9888983fb43"><div class="ttname"><a href="struct_player.html#a4a8b7f689e924b15a9e6f9888983fb43">Player::Player</a></div><div class="ttdeci">Player(const Player &amp;other)</div><div class="ttdoc">Construiește o copie a jucătorului.</div></div>
+<div class="ttc" id="astruct_player_html_a56ac1b030897173395f18c99f522827b"><div class="ttname"><a href="struct_player.html#a56ac1b030897173395f18c99f522827b">Player::operator!=</a></div><div class="ttdeci">bool operator!=(const Player &amp;other) const</div><div class="ttdoc">Compară datele jucătorilor.</div></div>
+<div class="ttc" id="astruct_player_html_a5e26b919b7d0174af623068c9ad48500"><div class="ttname"><a href="struct_player.html#a5e26b919b7d0174af623068c9ad48500">Player::BuyRange</a></div><div class="ttdeci">void BuyRange()</div><div class="ttdoc">Cumpără o îmbunătățire a distanței de colectare.</div></div>
+<div class="ttc" id="astruct_player_html_a6ad76399886e61c407f8afc713145f9d"><div class="ttname"><a href="struct_player.html#a6ad76399886e61c407f8afc713145f9d">Player::Player</a></div><div class="ttdeci">Player(const Point &amp;_position, int _coins, float _speed, float _range)</div><div class="ttdoc">Construiește un jucător cu valori explicite.</div></div>
+<div class="ttc" id="astruct_player_html_a7a097f8bbd71465ecb1d2af9437b5a12"><div class="ttname"><a href="struct_player.html#a7a097f8bbd71465ecb1d2af9437b5a12">Player::Move</a></div><div class="ttdeci">void Move(float dx, float dz, float mapWidth, float mapDepth)</div><div class="ttdoc">Deplasează jucătorul în limitele hărții.</div></div>
+<div class="ttc" id="astruct_player_html_a87754282452d80003ec09db495b0bce6"><div class="ttname"><a href="struct_player.html#a87754282452d80003ec09db495b0bce6">Player::BuySpeed</a></div><div class="ttdeci">void BuySpeed()</div><div class="ttdoc">Cumpără o îmbunătățire a vitezei de deplasare.</div></div>
+<div class="ttc" id="astruct_player_html_a893fad2b12470063322ea7962db429bf"><div class="ttname"><a href="struct_player.html#a893fad2b12470063322ea7962db429bf">Player::pickupRange</a></div><div class="ttdeci">float pickupRange</div><div class="ttdoc">Distanța curentă de colectare a obiectelor.</div><div class="ttdef"><b>Definition</b> Player.hpp:21</div></div>
+<div class="ttc" id="astruct_player_html_a9cb83df3e8030640711108c5c4ffab4f"><div class="ttname"><a href="struct_player.html#a9cb83df3e8030640711108c5c4ffab4f">Player::operator==</a></div><div class="ttdeci">bool operator==(const Player &amp;other) const</div><div class="ttdoc">Compară datele jucătorilor.</div></div>
+<div class="ttc" id="astruct_player_html_aac9c0114d8784c5230fe910e0dc24f4b"><div class="ttname"><a href="struct_player.html#aac9c0114d8784c5230fe910e0dc24f4b">Player::movementSpeed</a></div><div class="ttdeci">float movementSpeed</div><div class="ttdoc">Viteza curentă de deplasare.</div><div class="ttdef"><b>Definition</b> Player.hpp:19</div></div>
+<div class="ttc" id="astruct_player_html_adeeb2f4856cdf6a0facef94a892c751c"><div class="ttname"><a href="struct_player.html#adeeb2f4856cdf6a0facef94a892c751c">Player::coins</a></div><div class="ttdeci">int coins</div><div class="ttdoc">Numărul de monede deținute.</div><div class="ttdef"><b>Definition</b> Player.hpp:17</div></div>
+<div class="ttc" id="astruct_player_html_affe0cc3cb714f6deb4e62f0c0d3f1fd8"><div class="ttname"><a href="struct_player.html#affe0cc3cb714f6deb4e62f0c0d3f1fd8">Player::Player</a></div><div class="ttdeci">Player()</div><div class="ttdoc">Construiește un jucător cu valori implicite.</div></div>
+<div class="ttc" id="astruct_point_html"><div class="ttname"><a href="struct_point.html">Point</a></div><div class="ttdoc">Reprezintă o poziție în lumea tridimensională a simulatorului.</div><div class="ttdef"><b>Definition</b> Point.hpp:13</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="_player_8hpp.html">Player.hpp</a></li>
+    <li class="footer">Generat de <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

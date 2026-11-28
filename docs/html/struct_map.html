@@ -1,0 +1,447 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ro">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Simulator pentru curățarea insulei: Referinţă la structura Map</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Simulator pentru curățarea insulei<span id="projectnumber">&#160;Laboratorul 6</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generat de Doxygen 1.14.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Caută',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('struct_map.html','','struct_map-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Se încarcă...</div>
+<div class="SRStatus" id="Searching">Căutare...</div>
+<div class="SRStatus" id="NoMatches">Niciun rezultat</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referinţă la structura Map</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Stochează dimensiunile hărții și obiectele care pot fi colectate.  
+ <a href="#details">Mai mult...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_map_8hpp_source.html">Map.hpp</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Metode Publice</h2></td></tr>
+<tr class="memitem:a0f5ad0fd4563497b4214038cbca8b582" id="r_a0f5ad0fd4563497b4214038cbca8b582"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f5ad0fd4563497b4214038cbca8b582">Map</a> ()</td></tr>
+<tr class="memdesc:a0f5ad0fd4563497b4214038cbca8b582"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construiește o hartă cu dimensiuni implicite.  <br /></td></tr>
+<tr class="memitem:aa70f87eb0881b70d1695e9a645af22f9" id="r_aa70f87eb0881b70d1695e9a645af22f9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa70f87eb0881b70d1695e9a645af22f9">Map</a> (float _width, float _depth)</td></tr>
+<tr class="memdesc:aa70f87eb0881b70d1695e9a645af22f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construiește o hartă cu dimensiuni explicite.  <br /></td></tr>
+<tr class="memitem:af19b58ddac9be188873d8e24133dd95b" id="r_af19b58ddac9be188873d8e24133dd95b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af19b58ddac9be188873d8e24133dd95b">Map</a> (const <a class="el" href="struct_map.html">Map</a> &amp;other)</td></tr>
+<tr class="memdesc:af19b58ddac9be188873d8e24133dd95b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construiește o copie a hărții.  <br /></td></tr>
+<tr class="memitem:af1055bc2b92bf1e019807a84c6e3e448" id="r_af1055bc2b92bf1e019807a84c6e3e448"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_map.html">Map</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1055bc2b92bf1e019807a84c6e3e448">operator=</a> (const <a class="el" href="struct_map.html">Map</a> &amp;other)</td></tr>
+<tr class="memdesc:af1055bc2b92bf1e019807a84c6e3e448"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atribuie valorile altei hărți.  <br /></td></tr>
+<tr class="memitem:ab3e2316d4d182bef43f22e6a1c74feb1" id="r_ab3e2316d4d182bef43f22e6a1c74feb1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3e2316d4d182bef43f22e6a1c74feb1">operator==</a> (const <a class="el" href="struct_map.html">Map</a> &amp;other) const</td></tr>
+<tr class="memdesc:ab3e2316d4d182bef43f22e6a1c74feb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compară dimensiunile și conținutul hărților.  <br /></td></tr>
+<tr class="memitem:af7961afbee92ff1994e1aa7b80910b39" id="r_af7961afbee92ff1994e1aa7b80910b39"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7961afbee92ff1994e1aa7b80910b39">operator!=</a> (const <a class="el" href="struct_map.html">Map</a> &amp;other) const</td></tr>
+<tr class="memdesc:af7961afbee92ff1994e1aa7b80910b39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compară dimensiunile și conținutul hărților.  <br /></td></tr>
+<tr class="memitem:a67b222c575eee96246c2f3fd25b4912c" id="r_a67b222c575eee96246c2f3fd25b4912c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67b222c575eee96246c2f3fd25b4912c">Init</a> ()</td></tr>
+<tr class="memdesc:a67b222c575eee96246c2f3fd25b4912c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adaugă pe hartă obiectele inițiale de gunoi.  <br /></td></tr>
+<tr class="memitem:a2adb4f14a6fc82828600bbe3d42b1ccc" id="r_a2adb4f14a6fc82828600bbe3d42b1ccc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2adb4f14a6fc82828600bbe3d42b1ccc">TrashLeft</a> () const</td></tr>
+<tr class="memdesc:a2adb4f14a6fc82828600bbe3d42b1ccc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Numără obiectele care mai pot fi colectate.  <br /></td></tr>
+<tr class="memitem:a5822b9a457d6af185ec9bbd3f48ae828" id="r_a5822b9a457d6af185ec9bbd3f48ae828"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5822b9a457d6af185ec9bbd3f48ae828">Collect</a> (const <a class="el" href="struct_point.html">Point</a> &amp;playerPos, float range)</td></tr>
+<tr class="memdesc:a5822b9a457d6af185ec9bbd3f48ae828"><td class="mdescLeft">&#160;</td><td class="mdescRight">Elimină obiectele aflate în raza de colectare a jucătorului.  <br /></td></tr>
+<tr class="memitem:a03f989910cadf1879858313a6fc6dd31" id="r_a03f989910cadf1879858313a6fc6dd31"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03f989910cadf1879858313a6fc6dd31">SortByValue</a> ()</td></tr>
+<tr class="memdesc:a03f989910cadf1879858313a6fc6dd31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sortează obiectele descrescător după valoarea în monede.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Atribute Publice</h2></td></tr>
+<tr class="memitem:a2a69f6a89f5f69dac37e7f7152693aa2" id="r_a2a69f6a89f5f69dac37e7f7152693aa2"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2a69f6a89f5f69dac37e7f7152693aa2">width</a> = 10.0f</td></tr>
+<tr class="memdesc:a2a69f6a89f5f69dac37e7f7152693aa2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lățimea hărții.  <br /></td></tr>
+<tr class="memitem:ab9296c53d33603520e6ae814f07c929d" id="r_ab9296c53d33603520e6ae814f07c929d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9296c53d33603520e6ae814f07c929d">depth</a> = 10.0f</td></tr>
+<tr class="memdesc:ab9296c53d33603520e6ae814f07c929d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adâncimea hărții.  <br /></td></tr>
+<tr class="memitem:a14856046dc8200ae10da36f43645d45e" id="r_a14856046dc8200ae10da36f43645d45e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="struct_item.html">Item</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14856046dc8200ae10da36f43645d45e">trash</a></td></tr>
+<tr class="memdesc:a14856046dc8200ae10da36f43645d45e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obiectele de gunoi aflate pe hartă.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descriere Detaliată</h2>
+<div class="textblock"><p>Stochează dimensiunile hărții și obiectele care pot fi colectate. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentaţia pentru Constructori şi Destructori</h2>
+<a id="a0f5ad0fd4563497b4214038cbca8b582" name="a0f5ad0fd4563497b4214038cbca8b582"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f5ad0fd4563497b4214038cbca8b582">&#9670;&#160;</a></span>Map() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Map::Map </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Construiește o hartă cu dimensiuni implicite. </p>
+
+</div>
+</div>
+<a id="aa70f87eb0881b70d1695e9a645af22f9" name="aa70f87eb0881b70d1695e9a645af22f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa70f87eb0881b70d1695e9a645af22f9">&#9670;&#160;</a></span>Map() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Map::Map </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>_width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>_depth</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Construiește o hartă cu dimensiuni explicite. </p>
+<dl class="params"><dt>Parametri</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">_width</td><td>Lățimea hărții. </td></tr>
+    <tr><td class="paramname">_depth</td><td>Adâncimea hărții. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af19b58ddac9be188873d8e24133dd95b" name="af19b58ddac9be188873d8e24133dd95b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af19b58ddac9be188873d8e24133dd95b">&#9670;&#160;</a></span>Map() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Map::Map </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_map.html">Map</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Construiește o copie a hărții. </p>
+<dl class="params"><dt>Parametri</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Harta sursă. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentaţia Funcţiilor Membre</h2>
+<a id="a5822b9a457d6af185ec9bbd3f48ae828" name="a5822b9a457d6af185ec9bbd3f48ae828"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5822b9a457d6af185ec9bbd3f48ae828">&#9670;&#160;</a></span>Collect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Map::Collect </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_point.html">Point</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>playerPos</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>range</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Elimină obiectele aflate în raza de colectare a jucătorului. </p>
+<dl class="params"><dt>Parametri</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">playerPos</td><td>Poziția jucătorului. </td></tr>
+    <tr><td class="paramname">range</td><td>Distanța maximă de colectare. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Întoarce</dt><dd>Numărul obiectelor eliminate. </dd></dl>
+
+</div>
+</div>
+<a id="a67b222c575eee96246c2f3fd25b4912c" name="a67b222c575eee96246c2f3fd25b4912c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67b222c575eee96246c2f3fd25b4912c">&#9670;&#160;</a></span>Init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Map::Init </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adaugă pe hartă obiectele inițiale de gunoi. </p>
+
+</div>
+</div>
+<a id="af7961afbee92ff1994e1aa7b80910b39" name="af7961afbee92ff1994e1aa7b80910b39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7961afbee92ff1994e1aa7b80910b39">&#9670;&#160;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Map::operator!= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_map.html">Map</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compară dimensiunile și conținutul hărților. </p>
+<dl class="params"><dt>Parametri</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Harta de comparat. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Întoarce</dt><dd>Adevărat dacă hărțile diferă. </dd></dl>
+
+</div>
+</div>
+<a id="af1055bc2b92bf1e019807a84c6e3e448" name="af1055bc2b92bf1e019807a84c6e3e448"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1055bc2b92bf1e019807a84c6e3e448">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_map.html">Map</a> &amp; Map::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_map.html">Map</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Atribuie valorile altei hărți. </p>
+<dl class="params"><dt>Parametri</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Harta sursă. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Întoarce</dt><dd>Referință la această hartă. </dd></dl>
+
+</div>
+</div>
+<a id="ab3e2316d4d182bef43f22e6a1c74feb1" name="ab3e2316d4d182bef43f22e6a1c74feb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3e2316d4d182bef43f22e6a1c74feb1">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Map::operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_map.html">Map</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compară dimensiunile și conținutul hărților. </p>
+<dl class="params"><dt>Parametri</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Harta de comparat. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Întoarce</dt><dd>Adevărat dacă hărțile sunt egale. </dd></dl>
+
+</div>
+</div>
+<a id="a03f989910cadf1879858313a6fc6dd31" name="a03f989910cadf1879858313a6fc6dd31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03f989910cadf1879858313a6fc6dd31">&#9670;&#160;</a></span>SortByValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Map::SortByValue </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sortează obiectele descrescător după valoarea în monede. </p>
+
+</div>
+</div>
+<a id="a2adb4f14a6fc82828600bbe3d42b1ccc" name="a2adb4f14a6fc82828600bbe3d42b1ccc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2adb4f14a6fc82828600bbe3d42b1ccc">&#9670;&#160;</a></span>TrashLeft()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Map::TrashLeft </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Numără obiectele care mai pot fi colectate. </p>
+<dl class="section return"><dt>Întoarce</dt><dd>Numărul obiectelor cu valoare pozitivă. </dd></dl>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentaţia Datelor Membre</h2>
+<a id="ab9296c53d33603520e6ae814f07c929d" name="ab9296c53d33603520e6ae814f07c929d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9296c53d33603520e6ae814f07c929d">&#9670;&#160;</a></span>depth</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Map::depth = 10.0f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Adâncimea hărții. </p>
+
+</div>
+</div>
+<a id="a14856046dc8200ae10da36f43645d45e" name="a14856046dc8200ae10da36f43645d45e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14856046dc8200ae10da36f43645d45e">&#9670;&#160;</a></span>trash</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="struct_item.html">Item</a>&gt; Map::trash</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Obiectele de gunoi aflate pe hartă. </p>
+
+</div>
+</div>
+<a id="a2a69f6a89f5f69dac37e7f7152693aa2" name="a2a69f6a89f5f69dac37e7f7152693aa2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a69f6a89f5f69dac37e7f7152693aa2">&#9670;&#160;</a></span>width</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Map::width = 10.0f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lățimea hărții. </p>
+
+</div>
+</div>
+<hr/>Documentaţia pentru această structură a fost generată din fişierul:<ul>
+<li><a class="el" href="_map_8hpp_source.html">Map.hpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="struct_map.html">Map</a></li>
+    <li class="footer">Generat de <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+  </ul>
+</div>
+</body>
+</html>

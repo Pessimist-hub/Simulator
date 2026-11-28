@@ -67,6 +67,11 @@ limba română. Pentru generarea paginilor HTML:
 doxygen Doxyfile
 ```
 
+Documentația HTML este păstrată în `docs/html`. Pentru a o publica pe GitHub
+Pages, în setările repository-ului selectează **Settings → Pages → Deploy
+from a branch**, ramura `lab06` și directorul `/docs`. După activare, pagina
+va fi disponibilă la `https://pessimist-hub.github.io/Simulator/`.
+
 ## Structura principală
 
 | Componentă | Responsabilitate |

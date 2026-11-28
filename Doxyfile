@@ -2,6 +2,7 @@ PROJECT_NAME = "Simulator pentru curățarea insulei"
 PROJECT_NUMBER = "Laboratorul 6"
 OUTPUT_LANGUAGE = Romanian
 OUTPUT_DIRECTORY = docs
+HTML_OUTPUT = html
 INPUT = .
 FILE_PATTERNS = *.hpp
 RECURSIVE = NO
