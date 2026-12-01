@@ -1,69 +1,49 @@
-﻿# Simulator
-Island Cleaner Simulator
-## Ideea jocului
-Playerul se trezeste singur, fără să știe cum a ajuns acolo. Insula cindva era nu poluata, dar acum e plină de gunoaie și murdărie peste tot. I se spune (printr-un mesaj sau un semn găsit pe plajă) că nu poate pleca de pe insulă până nu o curăță complet.
-Scopul jocului: strângi tot gunoiul de pe insulă ca să poți scăpa de acolo.
-Cum se joacă
-Te miști pe insulă cu W A S D
-Când te apropii de un gunoi, îl iei automat (sau apeși E)
-Pentru fiecare gunoi luat primești câteva puncte/coinuri
-Cu coinurile astea poți cumpăra upgrade-uri, ca să te ajute să cureți mai repede (de exemplu iei gunoiul de la o distanță mai mare, sau te miști mai repede)
-Când ai luat tot gunoiul de pe insulă, apare o barcă (sau un portal) prin care poți pleca asta e finalul jocului
-De ce coinuri și upgrade-uri
-Ca să nu fie plictisitor doar să aduni gunoi fără sens, o sa fie un sistem de recompensă. Cu cât cureți mai mult, cu atât progresezi mai repede.
-Idei de upgrade:
-Playerul o sa poata  sa ia gunoiul la distanta
-Viteză de mișcare mai mare
-Un fel de magnet care atrage gunoiul din jur
-Upgrade la cos de gunoi
-Player care se mișcă pe hartă
-Gunoaie puse prin diferite locuri de pe insulă când player-ul dă de ele, dispar și adaugă puncte
-Un contor care ține minte câte gunoaie au mai rămas
-Un contor pentru coinuri
-Când gunoiul a ajuns la 0, apare barca/portalul și jocul se termină
+# Island Cleaner Simulator — Laboratorul 2
 
+Această etapă extinde structurile proiectate în Lab 1 cu fișiere de
+implementare `.cpp` și un `Makefile`. Proiectul folosește C++17 și separă
+datele jocului de componentele motorului.
 
-## Point
-x, y, z
-DistanceTo
-## Item
-name
-position
-value
-## Player
-position
-coins
-movementSpeed
-pickupRange
-Move, BuySpeed, BuyRange
-## Map
-width, depth
-trash (vector<Item>)
-Init, TrashLeft, Collect
-## AudioController
-PlayPickup
-## GameEngine
-Init
-Run
-## EventListener
-GetEvent
-## Renderer
-Clear
-PutText
-DrawMap
+## Componente
 
+| Componentă | Responsabilitate |
+|---|---|
+| `Point`, `Item`, `Player`, `Map` | Reprezintă poziții, obiecte, jucătorul și harta insulei. |
+| `EventListener` | Delimitează preluarea evenimentelor de intrare. |
+| `Renderer` | Delimitează afișarea hărții și a interfeței. |
+| `AudioController` | Delimitează gestionarea sunetelor. |
+| `GameEngine` | Inițializează harta și pornește demonstrația motorului. |
 
+În Lab 2, motorul afișează mesaje de inițializare și rulare în consolă.
 
-## Cum se construiește proiectul
+> **Notă:** această etapă verifică structura și compilarea proiectului; nu
+> reprezintă încă jocul 3D interactiv. Funcționalitățile complete de deplasare,
+> colectare, randare și sunet nu sunt implementate aici.
 
-Proiectul folosește un Makefile și compilatorul g++ (MinGW).
+## Construire și rulare
 
-1. Deschide consola în folderul proiectului.
-2. Pentru a curăța fișierele vechi:
-   make clean
-3. Pentru a construi proiectul:
-   make
-4. Se va crea fișierul IslandCleaner.exe, plus fișiere .o (obiect) pentru fiecare
-   fișier .cpp.
-5. Rulează jocul cu:
-   ./IslandCleaner.exe
+Este necesar un compilator `g++` compatibil cu C++17 și GNU Make. În MSYS2
+UCRT64, instalează instrumentele dacă lipsesc:
+
+```sh
+pacman -S --needed git make mingw-w64-ucrt-x86_64-gcc
+```
+
+Clonează ramura și construiește proiectul din directorul repository-ului:
+
+```sh
+git clone --branch lab2 --single-branch https://github.com/Pessimist-hub/Simulator.git
+cd Simulator
+make clean
+make
+./IslandCleaner.exe
+```
+
+Executabilul generat este `IslandCleaner.exe`. Fișierele obiect `.o` și
+executabilul sunt rezultate locale ale compilării.
+
+## Organizarea codului
+
+Fiecare clasă are un header `.hpp` și, unde este cazul, un fișier de
+implementare `.cpp`. `Makefile` descrie compilarea și legarea programului,
+iar `Main.cpp` pornește `GameEngine`.
