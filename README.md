@@ -1,75 +1,43 @@
-# Island Cleaner Simulator
+# Island Cleaner Simulator — Laboratorul 4
 
-Un proiect C++ despre un jucător care curăță o insulă de deșeuri. Acest
-repository este dezvoltat în cadrul laboratoarelor de programare C++.
+Ramura `lab04` demonstrează folosirea bibliotecii standard C++ și a
+containerelor și algoritmilor STL în proiectul Island Cleaner. Este o
+demonstrație în consolă, nu jocul 3D interactiv din ramura `playgame`.
 
-> **Starea proiectului:** codul conține modelele de bază ale jocului și o
-> demonstrație a operațiilor C++. Mecanici precum mișcarea jucătorului,
-> cumpărarea upgrade-urilor și redarea hărții sunt încă în lucru.
+## Cerințe demonstrate
 
-## Despre joc
+- `std::vector<Item>` păstrează deșeurile din hartă, iar `std::string`
+  păstrează numele obiectelor.
+- Operatorii `>>` și `<<` folosesc fluxurile standard pentru citirea și
+  afișarea datelor.
+- Referințele constante sunt folosite pentru parametrii care nu trebuie
+  modificați; `GameEngine` deține componentele sale prin `std::unique_ptr`.
+- Algoritmii STL includ transformarea, sortarea, copierea, compararea și
+  căutarea numelor de obiecte (`std::transform`, `std::sort`, `std::copy`,
+  `std::equal`, `std::find_if`). Harta folosește și `std::count_if` și
+  `std::remove_if`.
 
-Jucătorul explorează insula și adună deșeurile pentru a o curăța. Ideile
-prevăzute pentru joc includ:
-
-- deplasarea pe hartă cu tastele `W`, `A`, `S`, `D`;
-- colectarea deșeurilor și obținerea de monede;
-- upgrade-uri pentru viteză și distanța de colectare;
-- afișarea numărului de obiecte rămase;
-- încheierea jocului după curățarea insulei.
-
-## Structura proiectului
-
-| Componentă | Responsabilitate |
-|---|---|
-| `Point` | Coordonate 3D și calculul distanței |
-| `Item` | Numele, poziția și valoarea unui obiect |
-| `Player` | Poziția, monedele și parametrii jucătorului |
-| `Map` | Dimensiunile hărții și obiectele de pe insulă |
-| `GameEngine` | Inițializarea și rularea jocului |
-| `Renderer` | Interfața de afișare a hărții și a textului |
-| `EventListener` | Preluarea evenimentelor de intrare |
-| `AudioController` | Gestionarea sunetelor |
-
-## Laboratorul 4 — Biblioteca standard C++ și STL
-
-Codul folosește elemente din biblioteca standard C++ pentru gestionarea
-datelor și resurselor:
-
-- `std::vector` pentru colecția de obiecte;
-- `std::string` pentru text;
-- fluxuri de intrare și ieșire (`std::istream`, `std::ostream`);
-- referințe și `std::unique_ptr` pentru lucrul cu obiecte;
-- algoritmi STL pentru sortare, căutare, copiere și filtrare.
-
-Programul demonstrează aceste operații prin afișarea obiectelor, sortarea
-numelor și căutarea unui obiect.
-
-## Laboratorul 3 — Constructori și operatori
-
-Pentru structurile jocului au fost implementați constructori și operatori de
-comparare, atribuire și flux:
-
-| Tip | Constructori | Operatori |
-|---|---|---|
-| `Point` | implicit, cu parametri, de copiere | `=`, `==`, `!=`, `>>`, `<<` |
-| `Item` | implicit, cu parametri, de copiere | `=`, `==`, `!=`, `>>`, `<<` |
-| `Player` | implicit, cu parametri, de copiere | `=`, `==`, `!=`, `>>`, `<<` |
-| `Map` | implicit, cu parametri, de copiere | `=`, `==`, `!=`, `>>`, `<<` |
-
-`AbstractRenderer` definește interfața abstractă pentru redare, iar
-`Renderer` o implementează.
+`Main.cpp` afișează rezultatele acestor operații. Unele funcții de joc rămân
+schelet: deplasarea și cumpărarea upgrade-urilor din `Player`, citirea reală a
+intrării din `EventListener`, precum și redarea și sunetul.
 
 ## Construire și rulare
 
-Este necesar un compilator `g++` compatibil cu C++17 și utilitarul `make`.
-Din directorul proiectului, rulează:
+În MSYS2 UCRT64, sunt necesare Git, GNU Make și compilatorul GCC:
 
 ```sh
+pacman -S --needed git make mingw-w64-ucrt-x86_64-gcc
+```
+
+Clonează ramura și rulează demonstrația:
+
+```sh
+git clone --branch lab04 --single-branch https://github.com/Pessimist-hub/Simulator.git
+cd Simulator
 make clean
 make
 ./IslandCleaner.exe
 ```
 
-`make clean` este opțional la prima construire. Folosește-l pentru a elimina
-fișierele generate și a recompila întregul proiect.
+Executabilul generat este `IslandCleaner.exe`. Rulează `make clean` înainte de
+recompilare pentru a elimina fișierele obiect și executabilul anterior.
