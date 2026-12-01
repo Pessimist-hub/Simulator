@@ -173,6 +173,7 @@ void Renderer::Initialize() {
         return;
     }
 
+    SetTraceLogLevel(LOG_ERROR);
     SetConfigFlags(FLAG_MSAA_4X_HINT | FLAG_WINDOW_RESIZABLE);
     InitWindow(1280, 800, "Island Cleaner - 3D");
     if (!IsWindowReady()) {

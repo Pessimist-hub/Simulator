@@ -10,16 +10,23 @@ date realizate in laboratoare si le foloseste in aplicatia raylib.
 - Windows 64-bit si MSYS2 UCRT64
 - `g++`, GNU Make si raylib 5
 
-Instaleaza raylib in MSYS2 UCRT64, daca nu este deja instalata:
+Instaleaza Git, apoi deschide terminalul **MSYS2 UCRT64** si instaleaza
+compilatorul, GNU Make si raylib:
 
 ```sh
-pacman -S mingw-w64-ucrt-x86_64-raylib
+pacman -S --needed git mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-make mingw-w64-ucrt-x86_64-raylib
 ```
 
 ## Construire si rulare
 
-Deschide terminalul **MSYS2 UCRT64**, mergi in directorul repository-ului si
-ruleaza:
+Daca repository-ul nu este deja pe calculator, cloneaza ramura `playgame`:
+
+```sh
+git clone --branch playgame --single-branch https://github.com/Pessimist-hub/Simulator.git
+cd Simulator
+```
+
+In continuare, din directorul repository-ului, compileaza si porneste jocul:
 
 ```sh
 make clean
@@ -27,18 +34,10 @@ make
 ./IslandCleaner.exe
 ```
 
-Din PowerShell, daca `make` nu este in `PATH`, foloseste executabilul instalat
-de MSYS2:
-
-```powershell
-C:\msys64\usr\bin\make.exe clean
-C:\msys64\usr\bin\make.exe
-.\IslandCleaner.exe
-```
-
-Porneste jocul din directorul repository-ului, ca sa poata gasi modelele din
-`Assets/Trash`. Executabilul si bibliotecile statice sunt generate local si
-nu trebuie adaugate in Git.
+Pastreaza terminalul MSYS2 UCRT64 pentru compilare si rulare, deoarece acesta
+configureaza calea catre bibliotecile raylib. Porneste jocul din directorul
+repository-ului, ca sa gaseasca modelele din `Assets/Trash` si sunetele din
+`Assets/Audio`. Executabilul si bibliotecile statice sunt generate local.
 
 ## Cum se joaca
 
