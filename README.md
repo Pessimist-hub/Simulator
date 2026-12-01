@@ -1,53 +1,36 @@
-﻿# Simulator
-Island Cleaner Simulator
-## Ideea jocului
-Playerul se trezeste singur, fără să știe cum a ajuns acolo. Insula cindva era nu poluata, dar acum e plină de gunoaie și murdărie peste tot. I se spune (printr-un mesaj sau un semn găsit pe plajă) că nu poate pleca de pe insulă până nu o curăță complet.
-Scopul jocului: strângi tot gunoiul de pe insulă ca să poți scăpa de acolo.
-Cum se joacă
-Te miști pe insulă cu W A S D
-Când te apropii de un gunoi, îl iei automat (sau apeși E)
-Pentru fiecare gunoi luat primești câteva puncte/coinuri
-Cu coinurile astea poți cumpăra upgrade-uri, ca să te ajute să cureți mai repede (de exemplu iei gunoiul de la o distanță mai mare, sau te miști mai repede)
-Când ai luat tot gunoiul de pe insulă, apare o barcă (sau un portal) prin care poți pleca asta e finalul jocului
-De ce coinuri și upgrade-uri
-Ca să nu fie plictisitor doar să aduni gunoi fără sens, o sa fie un sistem de recompensă. Cu cât cureți mai mult, cu atât progresezi mai repede.
-Idei de upgrade:
-Playerul o sa poata  sa ia gunoiul la distanta
-Viteză de mișcare mai mare
-Un fel de magnet care atrage gunoiul din jur
-Upgrade la cos de gunoi
-Player care se mișcă pe hartă
-Gunoaie puse prin diferite locuri de pe insulă când player-ul dă de ele, dispar și adaugă puncte
-Un contor care ține minte câte gunoaie au mai rămas
-Un contor pentru coinuri
-Când gunoiul a ajuns la 0, apare barca/portalul și jocul se termină
+# Island Cleaner Simulator — Laboratorul 1
 
+Proiectul începe cu modelarea în C++ a unui simulator în care jucătorul
+curăță o insulă de deșeuri. Această ramură definește structurile și
+interfețele de bază pentru etapele următoare.
 
-## Point
-x, y, z
-DistanceTo
-## Item
-name
-position
-value
-## Player
-position
-coins
-movementSpeed
-pickupRange
-Move, BuySpeed, BuyRange
-## Map
-width, depth
-trash (vector<Item>)
-Init, TrashLeft, Collect
-## AudioController
-PlayPickup
-## GameEngine
-Init
-Run
-## EventListener
-GetEvent
-## Renderer
-Clear
-PutText
-DrawMap
+## Conceptul jocului
+
+Jucătorul explorează o insulă poluată și adună deșeurile. Ideile de deplasare,
+colectare, monede, upgrade-uri și finalizare a jocului descriu direcția
+proiectului; ele nu reprezintă un joc funcțional în această etapă.
+
+## Modelul de date
+
+| Structură | Rol |
+|---|---|
+| `Point` | Reprezintă coordonate 3D (`x`, `y`, `z`) și calculează distanța dintre puncte. |
+| `Item` | Păstrează numele, poziția și valoarea unui obiect de pe insulă. |
+| `Player` | Păstrează poziția, monedele, viteza și raza de colectare; declară acțiuni pentru jucător. |
+| `Map` | Păstrează dimensiunile insulei și colecția de obiecte de tip `Item`. |
+
+Sunt schițate și interfețele `GameEngine`, `EventListener`, `Renderer` și
+`AudioController`, care separă logica jocului, intrarea, afișarea și sunetul.
+
+## Fișiere
+
+- Fișierele `.hpp` descriu structurile și interfețele proiectului.
+- `prompts_lab01.md` conține rezumatul solicitărilor folosite pentru această
+  etapă.
+
+## Starea proiectului
+
+Ramura `lab1` conține declarațiile inițiale, nu o aplicație executabilă:
+nu include implementările `.cpp`, un `Main.cpp` sau un `Makefile`. Codul nu se
+compilează și nu se rulează ca joc în această etapă. Implementarea continuă
+în ramurile laboratoarelor următoare.
